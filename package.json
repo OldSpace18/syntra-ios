@@ -1,0 +1,15 @@
+{
+  "name": "syntra-ios",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo SYNTRA ready"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/ios": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

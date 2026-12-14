@@ -1,0 +1,9 @@
+{
+  "appId": "com.averick.syntra",
+  "appName": "SYNTRA",
+  "webDir": "www",
+  "server": {
+    "url": "https://syntra-ai-chi.vercel.app/",
+    "cleartext": false
+  }
+}
